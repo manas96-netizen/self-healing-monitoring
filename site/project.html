@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project | Manas Mitta</title><link rel="stylesheet" href="style.css"></head>
+<body><header><strong>Manas Mitta</strong><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="project.html" aria-current=page>Project</a><a href="contact.html">Contact</a></nav></header>
+<main><h1>Self-healing monitoring system</h1>
+<p>A web server in Docker that is watched and restarted automatically when it stops responding.</p>
+<ol><li><b>Check.</b> A script requests the site every 10 seconds.</li>
+<li><b>Alert.</b> If the request fails, it writes an alert to a log.</li>
+<li><b>Restart.</b> It recreates the web container.</li>
+<li><b>Verify.</b> It checks again and records the result.</li></ol>
+<p>Prometheus collects the metrics and Grafana displays them.</p></main>
+<footer>Served by Nginx in Docker.</footer></body></html>
